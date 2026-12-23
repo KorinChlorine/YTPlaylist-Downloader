@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+downloads/
+.download_archive.txt
+.venv/
+venv/
